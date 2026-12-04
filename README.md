@@ -1,4 +1,4 @@
-# Student Management System – Project Description
+# Student Management System 
 
 ## 1. System Overview
 
