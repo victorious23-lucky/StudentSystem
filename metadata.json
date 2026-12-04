@@ -1,0 +1,6 @@
+{
+  "name": "ScholarBase — Student Management System",
+  "description": "Web-based institutional Student Management System for secure student registration, records management, search, updates, and enrollment administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
